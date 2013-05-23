@@ -1,7 +1,5 @@
 # ServerGrid
 
-![ServerGrid Simple Dashboard view](http://www.pizzaboxsoftware.co.uk/images/serverGridSimpleDashboard.png)
-
 ## About
 ServerGrid is a server monitoring application framework for Linux and Windows servers. It provides you with a centralised system from which to keep an eye on your server fleet and view CPU and Memory information without the need for SSH connections back to your system.
 
