@@ -10,7 +10,7 @@ url : http://_locationofyourserver_/api/updateMyGrid/
 Method: **POST**
 
 ### Required Post variables:
-* myIdent : your 32-character unique server identifier
+* ident : your 32-character unique server identifier
 * serverid : your server id in the monitoring app
 * userid : your user id in the ServerGrid monitoring app
 * memfree : free memory in Unix format   **MemFree:          120248 kB**
