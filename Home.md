@@ -7,7 +7,7 @@ ServerGrid is comprised of a PHP/Mysql/Twitter Bootstrap/Google Charts API mashu
 
 ServerGrid is available as a lightweight free download through Github.
 
-
+![VirtualRack Overview](https://github.com/TohuMuna/serverGrid/blob/master/documentation/virtualRackDisplay.png)
 
 ## Creating your own API interface
 If you want to create your own API interface mechanisms, API information can be found here [on the wiki](https://github.com/tohumuna/serverGrid/wiki/API-system)
